@@ -1,5 +1,17 @@
 # Açaí Roots - Frontend
 
+## Project Evolution
+
+**AI-Assisted Modernization — In Progress**
+
+Originally developed independently in 2023 without AI assistance, Açaí Roots is undergoing AI-assisted modernization, initiated in December 2026.
+
+- `v2023-original` — Original implementation.
+- `ai-modernized-v1` — Upcoming modernized version.
+
+The modernization focuses on security, architecture, automated testing, code quality, and maintainability.
+
+
 This is the main repository for the Açaí Roots project, responsible for the web interface (Vue.js).
 
 ## Live Project
